@@ -1,0 +1,506 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+header {
+    background: #123c69;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+nav {
+    background: #1e293b;
+    padding: 18px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+section {
+    background: white;
+    margin: 25px auto;
+    padding: 25px;
+    width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px #ddd;
+}
+
+h2 {
+    color: #123c69;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #e0efff;
+    padding: 25px;
+    flex: 1;
+    min-width: 180px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.card p {
+    font-size: 30px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+form {
+    display: grid;
+    gap: 15px;
+}
+
+input, select, button {
+    padding: 13px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+}
+
+button {
+    background: #123c69;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #2563eb;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #123c69;
+    color: white;
+}
+
+@media(max-width: 600px) {
+    .cards {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        width: 95%;
+        overflow-x: auto;
+    }
+}/* ===== PROFESSIONAL DASHBOARD DESIGN ===== */
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    margin: 0;
+}
+
+/* Header */
+header {
+    background: linear-gradient(120deg, #102a56, #1769aa);
+    color: white;
+    padding: 25px 35px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.15);
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 12px;
+}
+
+header p {
+    color: #dbeafe;
+}
+
+/* Navigation */
+nav {
+    background: white;
+    padding: 16px 30px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+}
+
+nav a {
+    color: #17436b;
+    text-decoration: none;
+    font-weight: 600;
+    margin-right: 25px;
+}
+
+nav a:hover {
+    color: #1684d8;
+}
+
+/* Sections */
+section {
+    background: white;
+    margin: 25px;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+}
+
+section h2 {
+    color: #17436b;
+    margin-bottom: 20px;
+}
+
+/* Dashboard Cards */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: linear-gradient(135deg, #17436b, #2685c9);
+    color: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 6px 15px rgba(23,67,107,0.15);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 16px;
+    color: #e0f2fe;
+}
+
+.card p {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* Forms */
+input, select {
+    width: 100%;
+    padding: 13px;
+    margin: 10px 0;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    box-sizing: border-box;
+    background: #fff;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #1684d8;
+    box-shadow: 0 0 0 3px #1684d822;
+}
+
+/* Buttons */
+button {
+    background: #1769aa;
+    color: white;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #102a56;
+    transform: translateY(-2px);
+}
+
+/* Search Box */
+#searchBooking {
+    max-width: 450px;
+    margin-bottom: 20px;
+    border: 1px solid #1769aa;
+}
+
+/* Service Records Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    overflow: hidden;
+}
+
+th {
+    background: #17436b;
+    color: white;
+    padding: 15px 10px;
+}
+
+td {
+    padding: 13px 10px;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: center;
+}
+
+tr:hover td {
+    background: #eff6ff;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    header {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 21px;
+    }
+
+    section {
+        margin: 12px;
+        padding: 15px;
+    }
+
+    nav a {
+        margin-right: 12px;
+    }
+
+    table {
+        font-size: 12px;
+    }
+
+    th, td {
+        padding: 8px 5px;
+    }
+}
+.feedback-section {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.feedback-section h2 {
+    color: #1e3a8a;
+    margin-bottom: 20px;
+}
+
+.feedback-section input,
+.feedback-section select,
+.feedback-section textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.feedback-card {
+    background: #f1f5f9;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.feedback-card h3 {
+    color: #1e3a8a;
+}
+.feedback-section {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.feedback-section h2 {
+    color: #174b78;
+    margin-bottom: 20px;
+}
+
+.feedback-card {
+    background: #f1f7fc;
+    padding: 18px;
+    margin-top: 15px;
+    border-left: 5px solid #1683c5;
+    border-radius: 8px;
+}
+
+.feedback-card h3 {
+    color: #174b78;
+    margin-bottom: 8px;
+}
+
+.feedback-card p {
+    margin: 8px 0;
+    color: #333;
+}
+.customer-section {
+    background: white;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.customer-section h2 {
+    color: #174b78;
+    margin-bottom: 20px;
+}
+
+.customer-section table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.customer-section th,
+.customer-section td {
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.customer-section th {
+    background: #174b78;
+    color: white;
+}
+
+.customer-section tr:hover {
+    background: #f1f7fc;
+}
+/* PROFESSIONAL DASHBOARD SIDEBAR */
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 240px;
+    height: 100vh;
+    background: #10243e;
+    padding: 25px 15px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 1000;
+    overflow-y: auto;
+}
+
+.sidebar h2 {
+    color: white;
+    font-size: 24px;
+    margin: 10px 5px 30px;
+}
+
+.sidebar .menu-title {
+    color: #91a8c2;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin: 0 8px 10px;
+}
+
+.sidebar a {
+    display: block;
+    color: #dce6f2;
+    text-decoration: none;
+    padding: 14px 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.sidebar a:hover {
+    background: #1769aa;
+    color: white;
+    transform: translateX(4px);
+}
+
+body:has(.sidebar) {
+    padding-left: 240px;
+    box-sizing: border-box;
+}
+
+@media (max-width: 700px) {
+    .sidebar {
+        width: 180px;
+        padding: 15px 10px;
+    }
+
+    body:has(.sidebar) {
+        padding-left: 180px;
+    }
+}
+body > 
+section.dashboard-page[hidden] {
+    display: none !important;
+}
+
+.dashboard-page {
+    width: 100%;
+    box-sizing: border-box;
+}
+/* ACTIVE SIDEBAR MENU */
+
+.sidebar a.active {
+    background: #1769aa;
+    color: white;
+    font-weight: bold;
+    border-left: 4px solid #ffffff;
+}
+/* PREVIOUS CUSTOMER HISTORY */
+
+.previous-history-card {
+    background: #eaf4ff;
+    border: 1px solid #1769aa;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 15px 0;
+    color: #1e293b;
+}
+
+.previous-history-card h3 {
+    color: #123c69;
+    margin-bottom: 12px;
+}
+
+.previous-history-card p {
+    margin: 8px 0;
+    font-size: 14px;
+}
+
+.previous-history-card hr {
+    border: 0;
+    border-top: 1px solid #cbd5e1;
+    margin: 12px 0;
+}

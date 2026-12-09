@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AutoCare - Vehicle Service Center</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .hero {
+            min-height: 430px;
+            padding: 65px 8%;
+            display: flex;
+            align-items: center;
+            background: linear-gradient(120deg, #10243e, #176b9b);
+            color: white;
+        }
+        .hero-content { max-width: 650px; }
+        .hero h1 { font-size: 42px; margin-bottom: 15px; }
+        .hero p { font-size: 18px; line-height: 1.7; }
+        .home-btn {
+            display: inline-block;
+            padding: 13px 24px;
+            margin: 12px 8px 0 0;
+            background: #f59e0b;
+            color: #111827;
+            text-decoration: none;
+            border-radius: 7px;
+            font-weight: bold;
+        }
+        .home-section { padding: 45px 8%; text-align: center; }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(190px,1fr));
+            gap: 20px;
+            margin-top: 25px;
+        }
+        .service-box {
+            padding: 25px;
+            border-radius: 12px;
+            background: #f1f5f9;
+            color: #172b46;
+        }
+        .service-box h3 { margin-bottom: 10px; }
+        .home-footer {
+            background: #10243e;
+            color: white;
+            padding: 22px;
+            text-align: center;
+        }
+        @media(max-width:600px) {
+            .hero h1 { font-size: 30px; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h2>🚗 AutoCare Service Center</h2>
+    <nav>
+        <a href="home.html">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="login.html">Admin Login</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Your Vehicle, Our Responsibility!</h1>
+        <p>
+            Welcome to AutoCare Vehicle Service Center.
+            We provide reliable vehicle maintenance and
+            professional repair services.
+        </p>
+        <a href="#services" class="home-btn">Explore Services</a>
+        <a href="login.html" class="home-btn">Admin Login</a>
+        <a href="booking.html" class="home-btn">
+    Book Your Service
+</a>
+    </div>
+</section>
+
+<section class="home-section" id="services">
+    <h2>Our Services</h2>
+    <div class="service-grid">
+        <div class="service-box">
+            <h3>🛢️ Oil Change</h3>
+            <p>Regular engine oil maintenance.</p>
+        </div>
+        <div class="service-box">
+            <h3>🔧 General Service</h3>
+            <p>Complete vehicle inspection and servicing.</p>
+        </div>
+        <div class="service-box">
+            <h3>⚙️ Engine Repair</h3>
+            <p>Professional engine maintenance.</p>
+        </div>
+        <div class="service-box">
+            <h3>🛞 Brake Repair</h3>
+            <p>Brake inspection and maintenance.</p>
+        </div>
+    </div>
+</section>
+
+<section class="home-section" id="about">
+    <h2>About AutoCare</h2>
+    <p>
+        AutoCare is a vehicle service management center
+        focused on reliable service, customer satisfaction
+        and efficient vehicle maintenance.
+    </p>
+    <h3>Our Mission</h3>
+    <p>To provide dependable and quality vehicle services.</p>
+</section>
+
+<section class="home-section" id="contact">
+    <h2>Contact Us</h2>
+    <p>For service enquiries, contact our service center.</p>
+    <p>Email: autocare@example.com</p>
+    <p>Phone: +91 98765 43210</p>
+</section>
+
+<footer class="home-footer">
+    <p>© 2026 AutoCare Vehicle Service Center. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>

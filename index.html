@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Service Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <aside class="sidebar">
+    <h2>🚗 AutoCare</h2>
+
+    <p class="menu-title">MAIN MENU</p>
+
+    <a href="#dashboard">📊 Dashboard</a>
+    <a href="#booking">📅 Bookings</a>
+    <a href="#customers">👥 Customers</a>
+    <a href="#records">🔧 Service Records</a>
+    <a href="#analytics">📈 Analytics</a>
+    <a href="#feedback">⭐ Feedback</a>
+    <a href="home.html">🏠 Home Page</a>
+    <a href="login.html">🚪 Logout</a>
+</aside>
+
+<header>
+    <h1>Vehicle Service Management System</h1>
+    <button onclick="logoutAdmin()">Logout</button>
+    <p>Manage Your Vehicle Services Easily</p>
+</header>
+
+<nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#booking">Book Service</a>
+    <a href="#records">Service Records</a>
+</nav>
+<section id="dashboard" class="dashboard-page">
+
+    <h2>Dashboard</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Total Vehicles</h3>
+            <p id="totalVehicles">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Bookings</h3>
+            <p id="totalBookings">0</p>
+        </div>
+
+        <div class="card">
+            <h3>Completed Services</h3>
+            <p id="completedServices">0</p>
+        </div>
+    </div>
+</section>
+
+<section id="booking" class="dashboard-page">
+    <h2>Book Vehicle Service</h2>
+
+    <form id="serviceForm">
+        <input type="text" id="customer" placeholder="Customer Name" required>
+        <select id="vehicleType" required>
+    <option value="">Select Vehicle Type</option>
+    <option value="Car">Car</option>
+    <option value="Bike">Bike</option>
+    <option value="Scooty">Scooty</option>
+    <option value="XL">TVS XL</option>
+    <option value="Auto">Auto</option>
+</select>
+
+<div id="vehicleImagePreview">
+    <p>Select a vehicle to view image</p>
+</div>
+
+<input type="text" id="vehicle" placeholder="Vehicle Name" required>
+<input type="text" id="number" placeholder="Vehicle Number" required>
+<div id="previousCustomerHistory"></div>
+
+<select id="service" required>
+    <option value="">Select Service</option>
+    <option>Oil Change</option>
+    <option>General Service</option>
+    <option>Engine Repair</option>
+    <option>Brake Service</option>
+</select>
+
+<input type="date" id="date" required>
+
+        <button type="submit">Book Service</button>
+    </form>
+</section>
+<section id="analytics" class="dashboard-page">
+    <h2>📊 Booking Analytics</h2>
+
+    <div class="chart-container">
+        <canvas id="bookingChart"></canvas>
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<section id="recentBookings" class="dashboard-page">
+        <h2>🕒 Recent Bookings</h2>
+    <div id="recentBookingsList">
+        <p>No recent bookings available.</p>
+    </div>
+</section>
+<section id="records" class="dashboard-page">
+    <h2>Service Records</h2>
+    <input type="text" id="searchBooking"
+placeholder="Search by Customer Name or Vehicle Number">
+<button onclick="window.print()" class="print-btn">
+    Print Invoice
+</button>
+    <table>
+        <thead>
+            <tr>
+                <th>Customer</th>
+                <th>Vehicle</th>
+                <th>Number</th>
+                <th>Service</th>
+                <th>Date</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="recordsList"></tbody>
+    </table>
+</section>
+<script>
+if (sessionStorage.getItem("adminLoggedIn") !== "true") {
+    window.location.href = "login.html";
+}
+</script>
+<section class="customer-section dashboard-page" id="customers">
+    <h2>Customer Management</h2>
+    <input
+    type="text"
+    id="customerSearch"
+    placeholder="Search by customer name or vehicle number..."
+>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Customer Name</th>
+                <th>Vehicle</th>
+                <th>Vehicle Image</th>
+                <th>Vehicle Number</th>
+                <th>Service</th>
+            </tr>
+        </thead>
+        <tbody id="customerList"></tbody>
+    </table>
+</section>
+<section class="feedback-section dashboard-page" id="feedback">
+    <h2>Customer Feedback</h2>
+    <div class="feedback-summary">
+    <h3>Customer Satisfaction</h3>
+    <p>Total Reviews: <span id="totalReviews">0</span></p>
+    <p>Average Rating: <span id="averageRating">0</span> ⭐</p>
+</div>
+
+    <form id="feedbackForm">
+        <input
+            type="text"
+            id="feedbackName"
+            placeholder="Customer Name"
+            required
+        >
+
+        <select id="feedbackRating" required>
+            <option value="">Select Rating</option>
+            <option value="5">⭐⭐⭐⭐⭐ Excellent</option>
+            <option value="4">⭐⭐⭐⭐ Very Good</option>
+            <option value="3">⭐⭐⭐ Good</option>
+            <option value="2">⭐⭐ Fair</option>
+            <option value="1">⭐ Poor</option>
+        </select>
+
+        <textarea
+            id="feedbackMessage"
+            placeholder="Write your feedback"
+            required
+        ></textarea>
+
+        <button type="submit">Submit Feedback</button>
+    </form>
+
+    <div id="feedbackList"></div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
